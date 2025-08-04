@@ -1,0 +1,2 @@
+# sepideh-pharmacy
+django
